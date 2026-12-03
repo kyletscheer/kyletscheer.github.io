@@ -29,6 +29,12 @@ window.portfolioData = {
       link: "#" // Placeholder
     },*/
 {
+      title: "TutorDeck",
+      description: "Flashcard system for teachers and students to share.",
+      imageURL: "images/tutordeck_new.mp4",
+      link: "https://www.kylescheer.com/apps/tutordeck" // Placeholder
+    },
+{
       title: "KindFocus",
       description: "A better app blocker, made with care.",
       imageURL: "images/kindfocus_new.mp4",
