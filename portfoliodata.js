@@ -29,6 +29,12 @@ window.portfolioData = {
       link: "#" // Placeholder
     },*/
 {
+      title: "Free Daily Quote Widgets",
+      description: "Get custom quote widgets on your home screen.",
+      imageURL: "images/quotewidget_new.mp4",
+      link: "https://www.kylescheer.com/apps/quotewidget" // Placeholder
+    },
+{
       title: "TutorDeck",
       description: "Flashcard system for teachers and students to share.",
       imageURL: "images/tutordeck_new.mp4",
