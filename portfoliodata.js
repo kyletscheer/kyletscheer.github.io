@@ -90,6 +90,7 @@ window.portfolioData = {
         "Enter your real balances and get a step-by-step money plan based on the r/personalfinance Prime Directive. Everything stays in your browser.",
       link: "https://kylescheer.com/spillover",
       screenshotURL: "images/spillover_new.mp4",
+      fullVideoURL: "images/full/spillover_new.mp4",
     },
     {
       title: "Random Walk Laboratory",
@@ -98,6 +99,7 @@ window.portfolioData = {
         "Watch dots go for some random walks.",
       link: "https://www.kylescheer.com/randomwalk",
       screenshotURL: "images/randomwalk_new.mp4",
+      fullVideoURL: "images/full/randomwalk_new.mp4",
     },
     {
       title: "RankIt - Multi-Method Decision-Making Tool",
@@ -106,6 +108,7 @@ window.portfolioData = {
         "A tool to help you make decisions by ranking your options using multiple methods (pairwise comparison, weighted scoring, etc...).",
       link: "https://www.kylescheer.com/rankit",
       screenshotURL: "images/rankit_new.mp4",
+      fullVideoURL: "images/full/rankit_new.mp4",
     }, 
     {
       title: "Unit Sharp",
@@ -114,6 +117,7 @@ window.portfolioData = {
         "A mobile-first game for converting measurements (length, temperature, mass and more) to sharpen your mental math.",
       link: "https://www.kylescheer.com/unit-sharp",
       screenshotURL: "images/unitsharp_new.mp4",
+      fullVideoURL: "images/full/unitsharp_new.mp4",
     },
     {
       title: "Squarespace Assets Bulk Download Utility",
@@ -122,6 +126,7 @@ window.portfolioData = {
         "Tool to download all Squarespace image assets in bulk. Version for 'marathonphotos.live' watermarked images at <a href='https://www.kylescheer.com/marathon-photos-download/' target='_blank'>Marathon Photos Download</a>.",
       link: "https://www.kylescheer.com/squarespace-assets",
       screenshotURL: "images/squarespace_new.mp4",
+      fullVideoURL: "images/full/squarespace_new.mp4",
     },
     {
       title: "Natalie Portmanteau Game",
@@ -130,6 +135,7 @@ window.portfolioData = {
         "Two real movies. One blended plot. Name both films and watch the portmanteau splice together. ",
       link: "https://www.kylescheer.com/natalie_portmanteau",
       screenshotURL: "images/natalie_new.mp4",
+      fullVideoURL: "images/full/natalie_new.mp4",
     },
     {
       title: "Conversion Mental Math Step Generator",
@@ -138,6 +144,7 @@ window.portfolioData = {
         "Creates easy mental math steps for conversions (currency, unit, etc...)",
       link: "https://www.kylescheer.com/mental-math",
       screenshotURL: "images/mentalmath_new.mp4",
+      fullVideoURL: "images/full/mentalmath_new.mp4",
     },
     {
       title: "One Bag Interactive Explorer",
@@ -146,6 +153,7 @@ window.portfolioData = {
         "Check out my packing setup for my travels in an interactive way.",
       link: "https://www.kylescheer.com/onebag",
       screenshotURL: "images/onebag_new.mp4",
+      fullVideoURL: "images/full/onebag_new.mp4",
     },
     {
       title: "TravelCents - Currency Conversion Game",
@@ -154,6 +162,7 @@ window.portfolioData = {
         "Prepare for travel abroad with this currency conversion game. Improve your mental math.",
       link: "https://www.kylescheer.com/travel-cents",
       screenshotURL: "images/travelcents_new.mp4",
+      fullVideoURL: "images/full/travelcents_new.mp4",
     },
     {
       title: "Liars Dice Probability Calculator",
@@ -161,6 +170,7 @@ window.portfolioData = {
       description: "Figure out probabilities for the game liar's dice.",
       link: "https://www.kylescheer.com/liars-dice",
       screenshotURL: "images/liars-dice_new.mp4",
+      fullVideoURL: "images/full/liars-dice_new.mp4",
     },
     {
       title: "Weekday from a Date",
@@ -169,6 +179,7 @@ window.portfolioData = {
         "Find the weekday from a given date. Explainer, calculator, and 5-minute test.",
       link: "https://www.kylescheer.com/weekdays",
       screenshotURL: "images/weekday_new.mp4",
+      fullVideoURL: "images/full/weekday_new.mp4",
     },
     {
       title: "Estate Equitable Distribution",
@@ -177,6 +188,7 @@ window.portfolioData = {
         "How can we distribute an estate in an equitable way, using just an equation?",
       link: "https://www.kylescheer.com/equitable-distribution",
       screenshotURL: "images/equitable_new.mp4",
+      fullVideoURL: "images/full/equitable_new.mp4",
     },
     {
       title: "Harry Potter Stats + Random Chapter Generator",
@@ -185,6 +197,7 @@ window.portfolioData = {
         "Charts analyzing the Harry Potter books and a random chapter generator.",
       link: "https://www.kylescheer.com/harry_potter_stats",
       screenshotURL: "images/hp_new.mp4",
+      fullVideoURL: "images/full/hp_new.mp4",
     },
     {
       title: "The Numbers Game",
@@ -193,6 +206,7 @@ window.portfolioData = {
         "Get some digits. Put in some symbols. Complete the equation.",
       link: "https://www.kylescheer.com/numbers_game",
       screenshotURL: "images/numbers-game_new.mp4",
+      fullVideoURL: "images/full/numbers-game_new.mp4",
     },
     {
       title: "Last Letter Geography Game Analysis",
@@ -201,6 +215,7 @@ window.portfolioData = {
         "Discover patterns in geographical place names to win the Last Letter Game.",
       link: "https://www.kylescheer.com/last-letter",
       screenshotURL: "images/lastletter_new.mp4",
+      fullVideoURL: "images/full/lastletter_new.mp4",
     },
     {
       title: "Timor Numbers",
@@ -208,6 +223,7 @@ window.portfolioData = {
       description: "Write out numbers in the various languages of Timor-Leste.",
       link: "https://www.kylescheer.com/timor_numbers",
       screenshotURL: "images/timornumbers_new.mp4",
+      fullVideoURL: "images/full/timornumbers_new.mp4",
     },
     //  { title: "Elo Rankings Generator", date: "Jul, 2023", description: "Pairwise decision-making, generated based on user input. Life priorities example page.", link: "https://www.kylescheer.com/pairwise", screenshotURL: "images/.webp" },
     {
@@ -216,6 +232,7 @@ window.portfolioData = {
       description: "A Wordle knockoff using dates from history.",
       link: "https://www.kylescheer.com/historicle",
       screenshotURL: "images/historicle_new.mp4",
+      fullVideoURL: "images/full/historicle_new.mp4",
     },
     {
       title: "The Toilet Paper Problem",
@@ -224,6 +241,7 @@ window.portfolioData = {
         "Toilet paper can be deceptive. How much have you really used?",
       link: "https://www.kylescheer.com/toilet-paper",
       screenshotURL: "images/tp_new.mp4",
+      fullVideoURL: "images/full/tp_new.mp4",
     },
     {
       title: "Creating a Tree of Knowledge",
@@ -239,6 +257,7 @@ window.portfolioData = {
       description: "Some random tools where I play with letters and words.",
       link: "https://www.kylescheer.com/letters",
       screenshotURL: "images/letters_new.mp4",
+      fullVideoURL: "images/full/letters_new.mp4",
     },
     {
       title: "270 Game Guide",
@@ -254,6 +273,7 @@ window.portfolioData = {
         "Find the theoretical (and experimental) probability of event combinations occurring.",
       link: "https://www.kylescheer.com/probability",
       screenshotURL: "images/eventprobability_new.mp4",
+      fullVideoURL: "images/full/eventprobability_new.mp4",
     },
   ],
 

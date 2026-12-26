@@ -336,7 +336,7 @@
       $("#grid").onclick = (e) => {
         const card = e.target.closest(".proj"); if (!card) return;
         const p = projects[+card.dataset.i];
-        $("#dlgMedia").innerHTML = `<video controls autoplay muted loop playsinline src="${esc(p.screenshotURL)}"></video>`;
+        $("#dlgMedia").innerHTML = `<video controls autoplay muted loop playsinline src="${esc(p.fullVideoURL || p.screenshotURL)}"></video>`;
         $("#dlgDate").textContent = p.date || "";
         $("#dlgTitle").textContent = p.title;
         $("#dlgDesc").innerHTML = p.description; // author-written data
