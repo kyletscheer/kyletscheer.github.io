@@ -22,61 +22,59 @@ window.portfolioData = {
   // --- APPS (Mobile/Tool Projects) ---
   // Note: The content you provided had multiple repeated app entries. I condensed them to unique entries.
   apps: [
-    /*{
-      title: "LingoLeap",
-      description: "A phrase learning flashcard app designed for travelers on the go.",
-      imageURL: "url_to_lingoleap_screenshot",
-      link: "#" // Placeholder
-    },*/
-{
-      title: "Free Daily Quote Widgets",
-      description: "Get custom quote widgets on your home screen.",
-      imageURL: "images/quotewidget_new.mp4",
-      link: "https://www.kylescheer.com/apps/quotewidget" // Placeholder
-    },
-{
-      title: "TutorDeck",
-      description: "Flashcard system for teachers and students to share.",
-      imageURL: "images/tutordeck_new.mp4",
-      link: "https://www.kylescheer.com/apps/tutordeck" // Placeholder
-    },
-{
+    {
       title: "KindFocus",
-      description: "A better app blocker, made with care.",
+      description: "A calm app blocker that never makes you feel guilty.",
       imageURL: "images/kindfocus_new.mp4",
-      link: "https://www.kylescheer.com/apps/kindfocus" // Placeholder
-    },    
-{
+      link: "https://www.kylescheer.com/apps/kindfocus",
+    },
+    {
+      title: "Lokal",
+      description: "Learn hello and thank you before you land.",
+      imageURL: "images/lokal_home.mp4",
+      link: "https://www.kylescheer.com/apps/lokal",
+    },
+    {
+      title: "Free Daily Quote Widgets",
+      description: "560+ quotes for your Home Screen and Lock Screen.",
+      imageURL: "images/quotewidget_home.mp4",
+      link: "https://www.kylescheer.com/apps/quotewidget",
+    },
+    {
       title: "RandoRun",
-      description: "A random workout generator to keep your runs fun and varied.",
-      imageURL: "images/randorun_new.mp4",
-      link: "https://www.kylescheer.com/apps/randorun" // Placeholder
-    },
-  {
-      title: "Unit Sharp App - Convert Measurements Game (iOS)",
-      description:
-        "Practice converting measurements with this app.",
-      imageURL: "images/unitsharp_app_new.mp4",
-      link: "https://www.kylescheer.com/apps/unit-sharp", // Placeholder
+      description: "Turns a run into a full-body workout with random exercises.",
+      imageURL: "images/randorun_home.mp4",
+      link: "https://www.kylescheer.com/apps/randorun",
     },
     {
-      title: "TravelCents App - Currency Conversion Game (iOS)",
-      description:
-        "Prepare for travel abroad by practicing currency conversions.",
+      title: "TutorDeck",
+      description: "Flashcards that teachers and students share.",
+      imageURL: "images/tutordeck_new.mp4",
+      link: "https://www.kylescheer.com/apps/tutordeck",
+    },
+    {
+      title: "TravelCents",
+      description: "Practice converting currencies before you travel.",
       imageURL: "images/travelcents_app_new.mp4",
-      link: "https://www.kylescheer.com/apps/travelcents", // Placeholder
+      link: "https://www.kylescheer.com/apps/travelcents",
     },
     {
-      title: "Backdrop Player - Local videos with audio apps (iOS)",
-      description: "Watch local video files without your audio app pausing.",
-      imageURL: "images/backdrop_new.mp4",
-      link: "https://www.kylescheer.com/apps/backdrop", // Placeholder
+      title: "Unit Sharp",
+      description: "Learn to convert units in your head.",
+      imageURL: "images/unitsharp_app_new.mp4",
+      link: "https://www.kylescheer.com/apps/unit-sharp",
     },
     {
-      title: "Liar’s Dice Calculator (iOS)",
-      description: "Quickly calculate probabilities while playing Liar’s Dice.",
+      title: "Liar’s Dice Calculator",
+      description: "See the odds of any bid while you play.",
       imageURL: "images/liarsdiceapp_new.mp4",
       link: "https://www.kylescheer.com/apps/liars-dice",
+    },
+    {
+      title: "Backdrop Player",
+      description: "Watch your videos without stopping your music.",
+      imageURL: "images/backdrop_home.mp4",
+      link: "https://www.kylescheer.com/apps/backdrop",
     },
   ],
 
