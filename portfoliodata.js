@@ -35,6 +35,12 @@ window.portfolioData = {
       link: "https://www.kylescheer.com/apps/lokal",
     },
     {
+      title: "RandomFit",
+      description: "A new bodyweight workout every time.",
+      imageURL: "images/randomfit_home.mp4",
+      link: "https://www.kylescheer.com/apps/randomfit",
+    },
+    {
       title: "Free Daily Quote Widgets",
       description: "560+ quotes for your Home Screen and Lock Screen.",
       imageURL: "images/quotewidget_home.mp4",
